@@ -5,7 +5,6 @@ using System.Text;
 using System.Threading.Tasks;
 using CapaEntidad;
 using System.Data.SqlClient;
-using CapaEntidad;
 using System.Data;
 
 
